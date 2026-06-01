@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tuya NAS-RT01W6 Smart AC Controller",
+        "description": "Enter your Tuya IoT Platform cloud-project credentials and the controller's device ID. See the README for how to obtain these.",
+        "data": {
+          "access_id": "Access ID / Client ID",
+          "access_secret": "Access Secret / Client Secret",
+          "region": "Data center region",
+          "device_id": "Device ID (the hwktwkq controller)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not authenticate or read the device. Check the credentials, region, and device ID."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "scan_interval": "Poll interval (seconds)"
+        }
+      }
+    }
+  }
+}

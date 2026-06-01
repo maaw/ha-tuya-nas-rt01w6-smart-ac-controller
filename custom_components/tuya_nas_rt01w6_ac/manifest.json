@@ -1,0 +1,12 @@
+{
+  "domain": "tuya_nas_rt01w6_ac",
+  "name": "Tuya NAS-RT01W6 Smart AC Controller",
+  "codeowners": ["@maaw"],
+  "config_flow": true,
+  "documentation": "https://github.com/maaw/ha-tuya-nas-rt01w6-smart-ac-controller",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/maaw/ha-tuya-nas-rt01w6-smart-ac-controller/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

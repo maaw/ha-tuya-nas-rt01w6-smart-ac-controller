@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets — never commit credentials
+secrets.yaml
+.env
+*.creds
+
+# OS
+.DS_Store
+Thumbs.db
